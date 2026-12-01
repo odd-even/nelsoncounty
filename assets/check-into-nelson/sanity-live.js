@@ -452,8 +452,8 @@
       byHref[String(item.href)] = { item: item, index: index }
     })
     nodes.forEach(function (node, i) {
-      // Match CMS items to DOM by href so new static partners (e.g. Love Ridge)
-      // are not overwritten/cycled when they are not yet in Sanity.
+      // Match CMS items to DOM by href so static partners not yet in Sanity
+      // are not overwritten/cycled by index.
       var href = node.getAttribute('href') || ''
       var matched = href ? byHref[href] : null
       var item = matched ? matched.item : null
