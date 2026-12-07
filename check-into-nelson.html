@@ -426,7 +426,7 @@
       --radius: 20px;
       --pill: 999px;
       --ease: cubic-bezier(0.22, 1, 0.36, 1);
-      --hero-accent: #f0a8c0;
+      --hero-accent: #87c3d7;
       --font: Satoshi, "Satoshi Placeholder", system-ui, -apple-system, sans-serif;
 
       /* Frontpage category accents (icons/*.svg) */
@@ -703,7 +703,7 @@
     @property --hero-accent {
       syntax: "<color>";
       inherits: true;
-      initial-value: #f0a8c0;
+      initial-value: #87c3d7;
     }
     .hero {
       position: relative;
@@ -714,7 +714,7 @@
       color: var(--white);
       overflow: hidden;
       background: #1a1a1a;
-      --hero-accent: #f0a8c0;
+      --hero-accent: #87c3d7;
       transition: --hero-accent 1.1s ease;
     }
     .hero__media {
@@ -923,7 +923,7 @@
     }
     .hero__accent,
     .hero__letter--accent {
-      color: var(--hero-accent, #f0a8c0);
+      color: var(--hero-accent, #87c3d7);
     }
     .hero__swap.is-in .hero__letter {
       opacity: 1;
@@ -941,13 +941,13 @@
       background:
         radial-gradient(
           120% 95% at 0% 100%,
-          color-mix(in srgb, var(--hero-accent, #f0a8c0) 34%, transparent) 0%,
-          color-mix(in srgb, var(--hero-accent, #f0a8c0) 12%, transparent) 38%,
+          color-mix(in srgb, var(--hero-accent, #87c3d7) 34%, transparent) 0%,
+          color-mix(in srgb, var(--hero-accent, #87c3d7) 12%, transparent) 38%,
           transparent 68%
         ),
         rgba(10, 12, 11, 0.55);
       color: #fff;
-      border: 1px solid color-mix(in srgb, var(--hero-accent, #f0a8c0) 10%, rgba(255, 255, 255, 0.14));
+      border: 1px solid color-mix(in srgb, var(--hero-accent, #87c3d7) 10%, rgba(255, 255, 255, 0.14));
       border-radius: 18px;
       padding: 1.15rem 1.2rem 1.25rem;
       box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
@@ -986,7 +986,7 @@
     }
     .hero__promo .code-green,
     .hero__promo .promo-code__value {
-      color: var(--hero-accent, #f0a8c0);
+      color: var(--hero-accent, #87c3d7);
     }
     .hero__promo .promo-code--sm {
       display: flex;
@@ -1188,13 +1188,13 @@
         margin: 0;
         padding: 1rem 1rem 1.05rem;
         border-radius: 18px;
-        border: 1px solid color-mix(in srgb, var(--hero-accent, #f0a8c0) 10%, rgba(255, 255, 255, 0.14));
+        border: 1px solid color-mix(in srgb, var(--hero-accent, #87c3d7) 10%, rgba(255, 255, 255, 0.14));
         box-shadow: none;
         background:
           radial-gradient(
             130% 160% at 100% 0%,
-            color-mix(in srgb, var(--hero-accent, #f0a8c0) 34%, transparent) 0%,
-            color-mix(in srgb, var(--hero-accent, #f0a8c0) 12%, transparent) 42%,
+            color-mix(in srgb, var(--hero-accent, #87c3d7) 34%, transparent) 0%,
+            color-mix(in srgb, var(--hero-accent, #87c3d7) 12%, transparent) 42%,
             transparent 70%
           ),
           rgba(10, 12, 11, 0.55);
@@ -7204,7 +7204,7 @@
   <main id="main">
     <section class="hero" aria-label="Campaign hero">
       <div class="hero__media" aria-hidden="true">
-        <div class="hero__slide is-active" data-hero-accent="#f0a8c0">
+        <div class="hero__slide is-active" data-hero-accent="#87c3d7">
           <img
             src="assets/check-into-nelson/hero/01-farmhouse-1280.webp"
             srcset="assets/check-into-nelson/hero/01-farmhouse-1280.webp 1280w, assets/check-into-nelson/hero/01-farmhouse-1920.webp 1920w, assets/check-into-nelson/hero/01-farmhouse-2560.webp 2560w, assets/check-into-nelson/hero/01-farmhouse-3200.webp 3200w"
@@ -7214,7 +7214,7 @@
             height="2134" fetchpriority="high"
           />
         </div>
-        <div class="hero__slide" data-hero-accent="#e8b4c8">
+        <div class="hero__slide" data-hero-accent="#e6b14a">
           <img
             src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="assets/check-into-nelson/hero/02-farmhouse-1280.webp"
             data-srcset="assets/check-into-nelson/hero/02-farmhouse-1280.webp 1280w, assets/check-into-nelson/hero/02-farmhouse-1920.webp 1920w, assets/check-into-nelson/hero/02-farmhouse-2560.webp 2560w, assets/check-into-nelson/hero/02-farmhouse-3200.webp 3200w"
@@ -7264,7 +7264,7 @@
             height="1667" loading="lazy"
           />
         </div>
-        <div class="hero__slide" data-hero-accent="#9eb89a">
+        <div class="hero__slide" data-hero-accent="#f08c38">
           <img
             src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="assets/check-into-nelson/hero/06-spy-rock-1280.webp"
             data-srcset="assets/check-into-nelson/hero/06-spy-rock-1280.webp 1280w, assets/check-into-nelson/hero/06-spy-rock-1920.webp 1920w"
@@ -8793,7 +8793,7 @@
         var isEmbed = document.documentElement.classList.contains("is-embed");
         var heroRoot = document.querySelector(".hero") || document.documentElement;
         var accentColors = new Array(slides.length);
-        var DEFAULT_ACCENT = "#f0a8c0";
+        var DEFAULT_ACCENT = "#87c3d7";
         var touchStartX = 0;
         var touchStartY = 0;
         var touchMoved = false;
