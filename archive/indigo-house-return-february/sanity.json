@@ -1,0 +1,125 @@
+{
+  "removed": "2026-12-07",
+  "return": "2027-02",
+  "document": "campaign",
+  "projectId": "ccbigluo",
+  "dataset": "production",
+  "fragments": {
+    "introCard": {
+      "_key": "0979668e3fb7",
+      "copy": "5% off your stay with CHECKINTONELSON, plus complimentary coffee service during your visit.",
+      "href": "#feature-indigo-house",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-d67260778838df8488ef1ac902663b8bd77f5af2-480x600-webp",
+          "_type": "reference"
+        }
+      },
+      "imageUrl": "https://visit.nelsoncounty.com/assets/check-into-nelson/cards/indigo-house-card-480.webp",
+      "label": "Stay",
+      "name": "The Indigo House"
+    },
+    "itineraryStay": {
+      "_key": "9accdb896608",
+      "bookHref": "https://indigohouseva.com/",
+      "bookLabel": "Book Indigo House",
+      "discount": "5% off",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-b0a4d38f3f8b8555e614c6ddd5c47170380dd223-400x400-webp",
+          "_type": "reference"
+        }
+      },
+      "imageUrl": "https://visit.nelsoncounty.com/assets/check-into-nelson/cards/indigo-house-sq-400.webp",
+      "key": "indigo",
+      "offerNote": "5% off lodging + complimentary coffee with {code}",
+      "partner": "indigo-house",
+      "title": "The Indigo House"
+    },
+    "partnerChip": {
+      "_key": "08f7e1aff135",
+      "href": "#feature-indigo-house",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-b0a4d38f3f8b8555e614c6ddd5c47170380dd223-400x400-webp",
+          "_type": "reference"
+        }
+      },
+      "imageUrl": "https://visit.nelsoncounty.com/assets/check-into-nelson/cards/indigo-house-sq-400.webp",
+      "name": "The Indigo House"
+    },
+    "stay": {
+      "_key": "cb1c85fa5c0b",
+      "badge": "5% off",
+      "copy": "A welcoming Nelson County stay with room to slow down \u2014 and complimentary coffee service during your visit.",
+      "cta": {
+        "href": "https://indigohouseva.com/",
+        "label": "Book Indigo House"
+      },
+      "gallery": [
+        {
+          "_key": "a1ed70dfcf71",
+          "alt": "The Indigo House",
+          "image": {
+            "_type": "image",
+            "asset": {
+              "_ref": "image-f9c47ef802e99f3429578ceb3deacba4cd323690-1360x907-webp",
+              "_type": "reference"
+            }
+          },
+          "imageUrl": "https://visit.nelsoncounty.com/assets/check-into-nelson/slides/indigo-house/01-1600.webp?v=20261006b"
+        },
+        {
+          "_key": "fcd7e61dad7f",
+          "alt": "The Indigo House",
+          "image": {
+            "_type": "image",
+            "asset": {
+              "_ref": "image-4dfc018d7ccf8e6cc3df561f3b1888a44c3cf758-1360x907-webp",
+              "_type": "reference"
+            }
+          },
+          "imageUrl": "https://visit.nelsoncounty.com/assets/check-into-nelson/slides/indigo-house/02-1600.webp?v=20261006b"
+        },
+        {
+          "_key": "e9ba730e86b2",
+          "alt": "The Indigo House",
+          "image": {
+            "_type": "image",
+            "asset": {
+              "_ref": "image-3958b5c0814ac479f658f4b7b0d6c6aea1be74e7-1360x907-webp",
+              "_type": "reference"
+            }
+          },
+          "imageUrl": "https://visit.nelsoncounty.com/assets/check-into-nelson/slides/indigo-house/04-1600.webp?v=20261006b"
+        },
+        {
+          "_key": "675ce87ad6cd",
+          "alt": "The Indigo House",
+          "image": {
+            "_type": "image",
+            "asset": {
+              "_ref": "image-b0fd76b7a063a99407724c510faf7944e9203e96-1600x1067-webp",
+              "_type": "reference"
+            }
+          },
+          "imageUrl": "https://visit.nelsoncounty.com/assets/check-into-nelson/slides/indigo-house/05-1600.webp?v=20261006b"
+        }
+      ],
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-b0a4d38f3f8b8555e614c6ddd5c47170380dd223-400x400-webp",
+          "_type": "reference"
+        }
+      },
+      "imageUrl": "https://visit.nelsoncounty.com/assets/check-into-nelson/cards/indigo-house-sq-400.webp",
+      "key": "indigo-house",
+      "name": "The Indigo House",
+      "offerNote": "Promo code {code} for 5% off your stay, plus complimentary coffee service."
+    }
+  }
+}

@@ -319,7 +319,7 @@ export const campaignType = defineType({
       type: 'array',
       of: [{type: 'itineraryStay'}],
       group: 'itinerary',
-      description: 'Powers the stay picker in the itinerary. Keys must match farmhouse, backbone, indigo, retreat.',
+      description: 'Powers the stay picker. Keys in use: farmhouse, backbone, retreat. Indigo is archived until February 2027.',
     }),
     defineField({
       name: 'itinerarySips',

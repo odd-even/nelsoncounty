@@ -74,7 +74,7 @@ export const heroSlideType = defineType({
         list: [
           {title: 'Farmhouse at Veritas', value: '#feature-farmhouse'},
           {title: 'Devils Backbone Campground', value: '#feature-devils-backbone-camp'},
-          {title: 'The Indigo House', value: '#feature-indigo-house'},
+          {title: 'The Indigo House (archived until February 2027)', value: '#feature-indigo-house'},
           {title: 'Retreat at Crabtree Falls', value: '#feature-retreat-crabtree'},
           {title: 'Flying Fox Vineyard', value: '#feature-flying-fox'},
           {title: 'Glass Hollow Studio', value: '#feature-glass-hollow'},
@@ -220,7 +220,7 @@ export const itineraryStayType = defineType({
       name: 'key',
       title: 'ID',
       type: 'string',
-      description: 'Must match the page key: farmhouse, backbone, indigo, or retreat.',
+      description: 'Must match the page key: farmhouse, backbone, or retreat. Indigo is archived until February 2027.',
       validation: (Rule) => Rule.required(),
     }),
     defineField({name: 'title', title: 'Name', type: 'string', validation: (Rule) => Rule.required()}),

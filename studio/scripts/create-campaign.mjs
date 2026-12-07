@@ -52,7 +52,6 @@ await client.createOrReplace({
   stays: [
     {_key: 'farmhouse', key: 'farmhouse', name: 'Farmhouse at Veritas'},
     {_key: 'devils-backbone-camp', key: 'devils-backbone-camp', name: 'Devils Backbone Campground'},
-    {_key: 'indigo-house', key: 'indigo-house', name: 'The Indigo House'},
     {_key: 'retreat-crabtree', key: 'retreat-crabtree', name: 'The Retreat at Crabtree Falls'},
   ],
   partners: [
