@@ -201,8 +201,33 @@
     if (data.heroSlides && data.heroSlides.length) {
       var heroSlideEls = document.querySelectorAll('.hero__slide')
       var heroDots = document.querySelectorAll('.hero__dot')
+      var usedSlides = []
+      var usedDots = []
       data.heroSlides.forEach(function (slide, i) {
-        var slideEl = heroSlideEls[i]
+        var slideEl = null
+        if (slide.href) {
+          for (var n = 0; n < heroSlideEls.length; n++) {
+            if (usedSlides.indexOf(heroSlideEls[n]) !== -1) continue
+            if (heroSlideEls[n].getAttribute('data-hero-target') === slide.href) {
+              slideEl = heroSlideEls[n]
+              break
+            }
+          }
+        }
+        if (!slideEl && heroSlideEls[i] && usedSlides.indexOf(heroSlideEls[i]) === -1) slideEl = heroSlideEls[i]
+        if (slideEl) usedSlides.push(slideEl)
+        var dot = null
+        if (slide.href) {
+          for (var d = 0; d < heroDots.length; d++) {
+            if (usedDots.indexOf(heroDots[d]) !== -1) continue
+            if (heroDots[d].getAttribute('data-hero-target') === slide.href) {
+              dot = heroDots[d]
+              break
+            }
+          }
+        }
+        if (!dot && heroDots[i] && usedDots.indexOf(heroDots[i]) === -1) dot = heroDots[i]
+        if (dot) usedDots.push(dot)
         if (slideEl) {
           // Prefer the sharp slide image — blur clones must not shift the index.
           var sharp =
@@ -214,7 +239,6 @@
           if (blur) paintImg(blur, slide, '', 'hero')
           mark(sharp, itemPath('heroSlides', slide, i) + '.image')
         }
-        var dot = heroDots[i]
         if (dot) {
           if (slide.label) dot.setAttribute('aria-label', slide.label)
           if (slide.href) dot.setAttribute('data-hero-target', slide.href)

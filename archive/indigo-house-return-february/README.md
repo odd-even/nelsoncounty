@@ -1,4 +1,4 @@
-# The Indigo House — return in February 2027
+# The Indigo House — return in March 2027
 
 Taken off Check Into Nelson on 2026-12-07. Photos stay in `assets/check-into-nelson/` (`cards/indigo-house-*` and `slides/indigo-house/`).
 
